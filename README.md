@@ -60,3 +60,18 @@
 </div><br>
 </div>
 
+<br />
+
+## 🌱 오픈소스 기여
+
+| 프로젝트 | 기여 내용 | PR |
+|---|---|---|
+| [react-bits](https://github.com/DavidHDev/react-bits) | 오타 수정 (`positon` → `position`) | [#111](https://github.com/DavidHDev/react-bits/pull/111) |
+
+<div>
+  <a href="https://github.com/DavidHDev/react-bits">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=DavidHDev&repo=react-bits&theme=dark">
+  </a>
+</div>
+
+
