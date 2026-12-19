@@ -67,6 +67,7 @@
 | 프로젝트 | 기여 내용 | PR |
 |---|---|---|
 | [react-bits](https://github.com/DavidHDev/react-bits) | 오타 수정 (`positon` → `position`) | [#111](https://github.com/DavidHDev/react-bits/pull/111) |
+| [Skullet](https://github.com/lochie/skullet) | 커스텀 스켈레톤의 스크린 리더 라벨 누락 재현·제보<br>React/Vue/Svelte 수정 및 회귀 테스트 PR 제출 | [Issue #33](https://github.com/lochie/skullet/issues/33) · [PR #54](https://github.com/lochie/skullet/pull/54) |
 
 <div>
   <a href="https://github.com/DavidHDev/react-bits">
