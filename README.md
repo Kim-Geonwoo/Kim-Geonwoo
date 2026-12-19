@@ -73,6 +73,9 @@
   <a href="https://github.com/DavidHDev/react-bits">
     <img src="https://github-stats-extended.vercel.app/api/pin/?username=DavidHDev&repo=react-bits&theme=dark">
   </a>
+  <a href="https://github.com/lochie/skullet">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=lochie&repo=skullet&theme=dark" alt="Skullet">
+  </a>
 </div>
 
 
